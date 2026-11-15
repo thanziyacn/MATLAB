@@ -1,0 +1,68 @@
+# NIELIT – Introduction to MATLAB & Simulink
+
+## About This Repository
+
+This repository documents my learning journey through a 5-day NIELIT course on Introduction to MATLAB & Simulink.
+
+As an Electrical and Electronics Engineering student, I created this repository to document the concepts I learned, practical exercises, MATLAB programs and introductory Simulink activities.
+
+## Course Overview
+
+- **Course:** Introduction to MATLAB & Simulink
+- **Duration:** 5 Days
+- **Institute:** NIELIT
+- **Assessment:** Exit Test – 10/10 (100%)
+
+## Topics Covered
+
+### 1. MATLAB Basics
+- Introduction to MATLAB
+- MATLAB interface and workspace
+- Variables and commands
+- Saving and loading workspace data
+- Command Window operations
+
+### 2. Matrix Operations
+- Creating matrices
+- Scalar, vector and matrix functions
+- Matrix and array operations
+- Colon operator
+- Linspace
+- Round-off functions
+
+### 3. MATLAB Functions
+- Built-in functions
+- Predefined variables
+- Help and documentation
+
+### 4. Data Visualization
+- Plotting graphs
+- Grid and axis commands
+- Axis labels and titles
+- Hold command
+- Subplots
+- Colours, line styles and markers
+- Legends
+
+### 5. Introduction to Simulink
+- Introduction to Simulink
+- Block-diagram modelling
+- Model-based design
+- Simulation concepts
+
+## Practical Work
+
+This repository will include:
+- MATLAB source code (`.m` files)
+- Practical exercises
+- Graphical outputs
+- Simulink models
+- Screenshots and learning documentation
+
+## Learning Objective
+
+To develop a foundation in MATLAB programming, engineering computation, data visualization and simulation, and apply these skills in Electrical and Electronics Engineering.
+
+---
+
+**Learning never stops. This repository represents one step in my engineering journey.**
