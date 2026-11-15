@@ -1,0 +1,1 @@
+Documentation of my 5-day NIELIT course on Introduction to MATLAB & Simulink, including MATLAB fundamentals, matrix operations, mathematical functions, data visualization and introductory Simulink concepts.
